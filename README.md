@@ -52,40 +52,6 @@ Submit a pull request
 MIT License
 
 
-## 🎯 Step-by-Step Build Process
-
-### Hour 1: Setup & Core Agent
-1. Set up project structure (10 min)
-2. Install dependencies (10 min)
-3. Create main.py with CLI interface (20 min)
-4. Build research agent foundation (20 min)
-
-### Hour 2: Tools & Features
-1. Implement web search tool (25 min)
-2. Build document processor with RAG (25 min)
-3. Add memory management (10 min)
-
-### Hour 3: Polish & Documentation
-1. Add error handling (15 min)
-2. Create Streamlit web interface (25 min)
-3. Write comprehensive README (20 min)
-
-## 🏆 Professional Highlights
-
-### Resume Points:
-- Built full-stack AI application with LangChain
-- Implemented RAG (Retrieval-Augmented Generation)
-- Created multi-tool agent architecture
-- Developed both CLI and web interfaces
-- Used vector databases for semantic search
-
-### GitHub Features:
-- Professional README with architecture diagrams
-- Modular, extensible codebase
-- Multiple interface options
-- Comprehensive error handling
-- Production-ready structure
-
 ## 🚀 Getting Started
 
 3. Get API keys:
@@ -95,7 +61,7 @@ MIT License
 4. Clone and run:
 ```bash
 git clone <your-repo>
-cd intellisearch-pro
+cd DocuMind-AI
 pip install -r requirements.txt
 cp .env.example .env
 # Edit .env with your API keys
